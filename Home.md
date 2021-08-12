@@ -1,1 +1,2 @@
-Welcome to the herakless wiki!
+Welcome to the Herakles wiki!
+
